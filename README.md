@@ -1,19 +1,20 @@
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME/ZeusProject">
+<a href="https://github.com/PYpehn/ZeusProject">
   <img src="https://c.tenor.com/NbtkMraaLtgAAAAd/tenor.gif" width="180" alt="ZeusProject icon"/>
 </a>
 
 # ⚡ ZeusProject
 
-**A fast, clean game launcher to organize and launch your library.**
+**A fast, lightweight Minecraft launcher with instances, mods, and modpacks.**
 
 ![Version](https://img.shields.io/badge/version-0.1.0-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+![Minecraft](https://img.shields.io/badge/minecraft-Java%20Edition-62b47a)
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
 
-[Features](#-features) • [Games](#-games) • [Installation](#-installation) • [Usage](#-usage) • [Roadmap](#-roadmap) • [Contributing](#-contributing)
+[Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Roadmap](#-roadmap) • [Contributing](#-contributing)
 
 </div>
 
@@ -21,40 +22,36 @@
 
 ## 📖 About
 
-ZeusProject is a lightweight game launcher that puts all your games in one place. Add your installed games, launch them in one click, and keep your library organized without the bloat.
+ZeusProject is a custom Minecraft: Java Edition launcher. Create separate instances for each version or modpack, install mod loaders in one click, and launch the game with the settings you want, all without the bloat.
 
 ## ✨ Features
 
-- 🚀 One-click game launching
-- 📚 Unified game library
-- 🖼️ Custom icons and covers
-- 🔍 Search, sort, and filter
-- ⚙️ Per-game launch options and arguments
-- ⏱️ Playtime tracking
+- 🔐 Microsoft account login
+- 📦 Multiple isolated instances (separate mods, saves, and settings)
+- 🎮 Support for release versions and snapshots
+- 🧩 Mod loader support: Fabric, Forge, NeoForge, and Quilt
+- 📥 Modpack import (Modrinth `.mrpack`, CurseForge `.zip`)
+- ☕ Automatic Java download and version matching
+- 🧠 Per-instance RAM allocation and JVM arguments
+- 🖼️ Custom instance icons and names
+- 🌐 Server list with quick-join
+- 👕 Skin preview
 - 🌙 Dark mode
 - 🪶 Lightweight and fast
-
-## 🎮 Games
-
-| Icon | Game | Status |
-|------|------|--------|
-| <img src="assets/gta6.png" width="40" alt="GTA 6"/> | Grand Theft Auto VI | 🕒 Planned |
-| <img src="assets/game2.png" width="40" alt="Game"/> | Your game here | ✅ Supported |
-
-> Add icons to the `assets/` folder and reference them in this table.
 
 ## 📸 Screenshots
 
 <!-- Replace with real screenshots -->
-| Library | Game Details |
-|---------|--------------|
-| ![Library](assets/screenshot-library.png) | ![Details](assets/screenshot-details.png) |
+| Instances | Mod Manager |
+|-----------|-------------|
+| ![Instances](assets/screenshot-instances.png) | ![Mods](assets/screenshot-mods.png) |
 
 ## 📦 Installation
 
 ### Requirements
 
-- Windows 10 or Windows 11
+- Windows 10+, macOS, or Linux
+- A Minecraft: Java Edition account (purchased)
 - Git
 
 ### Build from source
@@ -82,17 +79,18 @@ Prebuilt releases will be available on the [Releases](../../releases) page.
 
 ## 🕹️ Usage
 
-1. Open ZeusProject.
-2. Click **Add Game** and select the game's executable (`.exe`).
-3. Pick a custom icon or cover (optional).
-4. Press **Play**.
+1. Open ZeusProject and sign in with your Microsoft account.
+2. Click **New Instance** and pick a Minecraft version.
+3. (Optional) Choose a mod loader such as Fabric or Forge.
+4. Add mods or import a modpack.
+5. Press **Play**.
 
-### Launch options
+### Memory and JVM settings
 
-Set custom arguments per game in **Game Settings → Launch Options**, for example:
+Open **Instance Settings → Java** to set RAM and arguments, for example:
 
 ```
--windowed -novid
+-Xmx4G -Xms2G
 ```
 
 ## 🗂️ Project Structure
@@ -100,7 +98,11 @@ Set custom arguments per game in **Game Settings → Launch Options**, for examp
 ```
 ZeusProject/
 ├── assets/          # Icons, logos, screenshots
-├── src/             # Source code
+├── src/             # Launcher source code
+│   ├── auth/        # Microsoft login
+│   ├── instances/   # Instance management
+│   ├── loaders/     # Fabric, Forge, NeoForge, Quilt
+│   └── launch/      # Game launch logic
 ├── docs/            # Documentation
 ├── README.md
 └── LICENSE
@@ -109,12 +111,14 @@ ZeusProject/
 ## 🛣️ Roadmap
 
 - [x] Project setup
-- [ ] Add and launch games
-- [ ] Custom icons and covers
-- [ ] Playtime tracking
-- [ ] Auto-detect installed games
+- [ ] Microsoft authentication
+- [ ] Instance creation and launching
+- [ ] Mod loader installer
+- [ ] Modrinth and CurseForge integration
+- [ ] Modpack import and export
+- [ ] Skin manager
 - [ ] Themes and customization
-- [ ] Cloud sync for library
+- [ ] Auto-updater
 
 ## 🤝 Contributing
 
@@ -128,8 +132,11 @@ Contributions are welcome!
 
 ## ❓ FAQ
 
-**Does ZeusProject include any games?**
-No. It only launches games you already own and have installed.
+**Does ZeusProject include Minecraft?**
+No. You need to own Minecraft: Java Edition. The launcher downloads game files from Mojang's official servers using your account.
+
+**Which versions are supported?**
+Release versions and snapshots of Java Edition.
 
 **Is it free?**
 Yes, it's open source under the MIT License.
@@ -140,4 +147,12 @@ Released under the [MIT License](LICENSE).
 
 ## ⚠️ Disclaimer
 
-ZeusProject is an independent project and is not affiliated with or endors
+ZeusProject is an independent project and is not affiliated with, endorsed by, or associated with Mojang Studios, Microsoft, or Minecraft. "Minecraft" is a trademark of Mojang Studios. ZeusProject does not distribute any game files.
+
+---
+
+<div align="center">
+
+Made with ⚡ by [YOUR_NAME](https://github.com/YOUR_USERNAME)
+
+</div>
