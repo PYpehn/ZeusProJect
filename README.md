@@ -54,7 +54,7 @@ ZeusProject is a lightweight game launcher that puts all your games in one place
 
 ### Requirements
 
-- Windows 10 or later
+- Windows 10 or Windows 11
 - Git
 
 ### Build from source
