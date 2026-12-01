@@ -1,0 +1,2 @@
+{ "appId": "com.example.vilauncher.player", "productName": "VI Launcher", "directories": { "output": "dist/player" }, "files": ["main.js", "build/**/*"],
+  "win": { "target": "nsis" }, "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true } }
