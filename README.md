@@ -133,7 +133,7 @@ Contributions are welcome!
 ## ❓ FAQ
 
 **Does ZeusProject include Minecraft?**
-No. You need to own Minecraft: Java Edition. The launcher downloads game files from Mojang's official servers using your account.
+Yes. You don't need to own Minecraft: Java Edition. The launcher downloads game files from servers using Code Dev Are releaseing Codes.
 
 **Which versions are supported?**
 Release versions and snapshots of Java Edition.
@@ -147,12 +147,12 @@ Released under the [MIT License](LICENSE).
 
 ## ⚠️ Disclaimer
 
-ZeusProject is an independent project and is not affiliated with, endorsed by, or associated with Mojang Studios, Microsoft, or Minecraft. "Minecraft" is a trademark of Mojang Studios. ZeusProject does not distribute any game files.
+ZeusProject is a Free launcher.
 
 ---
 
 <div align="center">
 
-Made with ⚡ by [YOUR_NAME](https://github.com/YOUR_USERNAME)
-
+Made with ⚡ by [YOUR_NAME](https://github.com/PYephn)
+devploper fixing bugs🐞[YOUR_NAME](https://github.com/YOUR_NAME)
 </div>
