@@ -79,7 +79,7 @@ Prebuilt releases will be available on the [Releases](../../releases) page.
 
 ## 🕹️ Usage
 
-1. Open ZeusProject and sign in with your Microsoft account.
+1. Open ZeusProject and open a offline account.
 2. Click **New Instance** and pick a Minecraft version.
 3. (Optional) Choose a mod loader such as Fabric or Forge.
 4. Add mods or import a modpack.
