@@ -153,7 +153,7 @@ ZeusProject is a Free launcher.
 
 <div align="center">
 
-Made with ⚡ by [CyberKom](https://github.com/PYephn)
+Made with ⚡ by [CyberKom](https://github.com/PYpehn)
 
 <div align="center">
 
