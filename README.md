@@ -154,5 +154,9 @@ ZeusProject is a Free launcher.
 <div align="center">
 
 Made with ⚡ by [CyberKom](https://github.com/PYephn)
+
+<div align="center">
+
  devploper fixing bugs🐞  [pnlsw](https://github.com/yoyobabaog)
+
 </div>
