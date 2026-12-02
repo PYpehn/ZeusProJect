@@ -9,7 +9,7 @@
 **A fast, lightweight Minecraft launcher with instances, mods, and modpacks.**
 
 ![Version](https://img.shields.io/badge/version-0.1.0-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-CyberKom-green)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 ![Minecraft](https://img.shields.io/badge/minecraft-Java%20Edition-62b47a)
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
@@ -116,7 +116,7 @@ Yes. You don't need to own Minecraft: Java Edition. The launcher downloads game 
 Release versions and snapshots of Java Edition.
 
 **Is it free?**
-Yes, it's open source under the MIT License.
+Yes, it's open source under the CyberKom License.
 
 ## 📄 License
 
