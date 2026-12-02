@@ -22,7 +22,7 @@
 
 ## 📖 About
 
-ZeusProject is a custom Minecraft: Java Edition launcher. Create separate instances for each version or modpack, install mod loaders in one click, and launch the game with the settings you want, all without the bloat.
+ZeusProject is a custom Minecraft: Java Edition launcher. Create instances for each version or modpack, install mod loaders in one click, and launch the game with the settings you want, all without the bloat.
 
 ## ✨ Features
 
@@ -50,28 +50,15 @@ ZeusProject is a custom Minecraft: Java Edition launcher. Create separate instan
 
 ### Requirements
 
-- Windows 10+, macOS, or Linux
-- A Minecraft: Java Edition account (purchased)
+- Windows 10 or 11, macOS not avabilbe yet, or Linux not avabilbe yet
+- A Minecraft: Java Edition account (opitanl)
 - Git
 
 ### Build from source
 
-```bash
-git clone https://github.com/YOUR_USERNAME/ZeusProject.git
-cd ZeusProject
+```Soon..
 ```
-
-Then install dependencies and run (adjust for your stack):
-
-```bash
-# Node / Electron
-npm install
-npm start
-
-# or Python
-pip install -r requirements.txt
-python main.py
-```
+### Releases
 
 ### Download
 
