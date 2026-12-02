@@ -97,25 +97,15 @@ ZeusProject/
 
 ## 🛣️ Roadmap
 
-- [x] Project setup
-- [ ] Microsoft authentication
-- [ ] Instance creation and launching
-- [ ] Mod loader installer
-- [ ] Modrinth and CurseForge integration
-- [ ] Modpack import and export
-- [ ] Skin manager
-- [ ] Themes and customization
-- [ ] Auto-updater
+- [x] Project set up
+- [x] Instance creation and launching
+- [x] Mod loader installer
+- [x] Modrinth and CurseForge integration
+- [?] Modpack import and export
+- [x] Skin manager
+- [?] Themes and customization
+- [?] Auto-updater
 
-## 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repository
-2. Create a branch: `git checkout -b feature/my-feature`
-3. Commit your changes: `git commit -m "Add my feature"`
-4. Push the branch: `git push origin feature/my-feature`
-5. Open a Pull Request
 
 ## ❓ FAQ
 
@@ -130,7 +120,7 @@ Yes, it's open source under the MIT License.
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE).
+Released under the [CyberKom License](LICENSE).
 
 ## ⚠️ Disclaimer
 
